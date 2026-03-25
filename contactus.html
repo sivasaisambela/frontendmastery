@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+</head>
+<body>
+      <header>
+        <h1>Contact Us</h1>
+        <p>We would love to hear from you. Please fill out the form below.</p>
+    </header>
+
+    <nav>
+        <a href="#home" style="padding-right:275px">Home</a>
+        <a href="#about" style="padding-right:275px">About</a>
+        <a href="#contact" style="padding-right:245px">Contact</a>
+    </nav>
+ <main>
+        <section id="contact">
+        <article>
+            <h2>Get in Touch</h2>
+
+            <form action="#" method="post">
+                <div>
+                    <label for="name">Name</label>
+                    <input type="text"  id="name"  name="name" placeholder="Enter your name"  required   />
+                </div>
+
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email"  id="email" name="email" placeholder="Enter your email" required  />
+                </div>
+
+                <div>
+                    <p>Gender</p>
+                    <input type="radio" id="male" name="gender" value="Male" required />
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender" value="Female" />
+                    <label for="female">Female</label>
+
+                    <input type="radio" id="other" name="gender" value="Other" />
+                    <label for="other">Other</label>
+                </div>
+
+                <div>
+                    <p>Skills</p>
+                    <input type="checkbox" id="html" name="skills" value="HTML" />
+                    <label for="html">HTML</label>
+
+                    <input type="checkbox" id="css" name="skills" value="CSS" />
+                    <label for="css">CSS</label>
+
+                    <input type="checkbox" id="javascript" name="skills" value="JavaScript" />
+                    <label for="javascript">JavaScript</label>
+                </div>
+
+                <div>
+                    <label for="message">Message</label>
+                    <textarea   id="message"   name="message"  placeholder="Enter your message"   required></textarea>
+                </div>
+                
+                <div style="margin-top: 30px;">
+                    <button type="submit">Submit</button>
+                </div>
+            </form>
+        </article>
+    </section>
+</main>
+        <hr>
+      <footer>
+        <p>&copy; 2026 My Website. All rights reserved.</p>
+    </footer>
+</body>
+</html>
